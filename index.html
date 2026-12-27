@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafaela Soares ✿ ePortfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="flower" aria-hidden="true">✿</span>
+        <span>Rafaela Soares</span>
+      </a>
+      <div class="nav-right">
+        <nav aria-label="Main navigation">
+          <a href="#home" data-i18n="nav_home">Home</a>
+          <a href="#about" data-i18n="nav_about">About</a>
+          <a href="#journey" data-i18n="nav_journey">Journey</a>
+          <a href="#projects" data-i18n="nav_projects">Projects</a>
+          <a href="#skills" data-i18n="nav_skills">Stack</a>
+          <a href="#emtech">#EmTech</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="hero">
+      <div class="container">
+        <p class="prompt-line">
+          <span>rafaela@portfolio:~$</span>
+          <span class="path" data-i18n="hero_cmd">hello --welcome</span>
+        </p>
+        <h1>Rafaela Soares <span>✿</span></h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">Software Engineering · Backend &amp; Architecture · Applied AI &amp; Automation</p>
+        <p class="hero-bio" data-i18n="hero_bio">
+          Software Engineering student and Computer Maintenance &amp; Support technician (IFPE).
+          I build solutions with Java, Python, and system integrations — aiming for clear business rules,
+          sound architecture decisions, and practical value for the people using them.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/Rafa-sheSoares" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            GitHub ↗
+          </a>
+          <a href="https://www.linkedin.com/in/rafaela-soares-dev/" target="_blank" rel="noopener noreferrer" class="btn">
+            LinkedIn ↗
+          </a>
+          <a href="#contact" class="btn" data-i18n="hero_cta">
+            Let's talk
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="about_cmd">01 · about</p>
+          <h2 data-i18n="about_title">A bit about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="avatar-card">
+            <div class="avatar-frame">
+              <img src="assets/avatar.jpg" alt="Rafaela Soares" />
+            </div>
+            <p class="avatar-note" data-i18n-html="avatar_note">Rafaela Soares ✿<br />Software Engineering</p>
+          </div>
+
+          <div class="about-text">
+            <p data-i18n-html="about_p1">
+              Before moving into software, I studied <strong>Occupational Therapy</strong> — where I saw firsthand how
+              <strong>assistive technology</strong> expands the independence of thousands of people. I carry that perspective into engineering:
+              I like understanding the problem before writing code, thinking through architecture decisions, and building reliable tools that genuinely help someone.
+            </p>
+            <p data-i18n-html="about_p2">
+              I am currently pursuing a B.S. in <strong>Software Engineering at Jala University</strong> and hold a technical diploma in
+              <strong>Computer Maintenance &amp; Support from IFPE</strong>. Along the way, I have built academic and hands-on projects
+              spanning backend APIs, RAG, automation, architectural documentation, and system integrations.
+            </p>
+
+            <div class="reflection-box">
+              <p class="reflection-title" data-i18n-html="ref_title">
+                <span>✿</span> Reflection — SUNY #EmTech (Module 1)
+              </p>
+              <div class="reflection-list">
+                <p data-i18n-html="ref_easy">
+                  <span>Easiest habit:</span> hands-on curiosity — I like opening a new tool, testing it in a small project, and seeing how the pieces connect.
+                </p>
+                <p data-i18n-html="ref_hard">
+                  <span>Hardest habit:</span> choosing focus and slowing down. Because I move across backend, AI, architecture, and security, I have to remind myself to prioritize one step at a time.
+                </p>
+                <p data-i18n-html="ref_why">
+                  <span>Why keep learning:</span> because every new thing I learn becomes another way to solve problems with more autonomy and clarity.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section id="journey">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="journey_cmd">02 · journey</p>
+          <h2 data-i18n="journey_title">How I got here</h2>
+          <p class="section-desc" data-i18n="journey_desc">
+            A career in progress, shaped by hands-on practice, research, collaboration, and curiosity about the reasoning behind each technical choice.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <p class="timeline-meta" data-i18n="tl1_meta">Health &amp; accessibility background</p>
+            <h3 data-i18n="tl1_title">Studies in Occupational Therapy</h3>
+            <p data-i18n="tl1_desc">
+              Close contact with assistive technology and real-world usability — the starting point for viewing software as a tool for support and autonomy.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-meta" data-i18n="tl2_meta">Technical diploma · IFPE</p>
+            <h3 data-i18n="tl2_title">Computer Maintenance &amp; Support</h3>
+            <p data-i18n="tl2_desc">
+              Practical foundation in infrastructure, troubleshooting, technical support, and direct interaction with end users.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-meta" data-i18n="tl3_meta">Extension, research &amp; conference · 09/2025 – 07/2026</p>
+            <h3 data-i18n="tl3_title">ServidorOn &amp; IFgenia (Petrobras / IFPE)</h3>
+            <p data-i18n-html="tl3_desc">
+              Extension fellow building automations and a support bot with n8n, WhatsApp/Meta API, and SQL, plus documentation, videos, and training.
+              <strong>IFgenia</strong> won 1st place at the XBase 2026 Prototype Showcase (ERBASE) and resulted in an SBC paper.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-meta" data-i18n="tl4_meta">Undergraduate studies · Jala University</p>
+            <h3 data-i18n="tl4_title">B.S. in Software Engineering (in progress)</h3>
+            <p data-i18n="tl4_desc">
+              Individual and team projects covering backend APIs, databases, event-driven architecture, automated testing, CI/CD, and applied AI.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-meta" data-i18n="tl5_meta">Continuing education · in progress</p>
+            <h3 data-i18n="tl5_title">Hackers do Bem &amp; SUNY #EmTech</h3>
+            <p data-i18n="tl5_desc">
+              Strengthening information security fundamentals (RNP/SENAI-SP) and digital tools for lifelong learning (Coursera / Instituto Bold).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="proj_cmd">03 · projects</p>
+          <h2 data-i18n="proj_title">What I've built</h2>
+          <p class="section-desc" data-i18n="proj_desc">
+            More than a list of technologies, each project shows a real problem, how I approached the solution, and what I learned along the way.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- ATIS.vs2 -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gAtis" cx="25%" cy="30%" r="70%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.28"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gAtis2" cx="80%" cy="75%" r="65%"><stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.22"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gAtis)"/><rect width="420" height="132" fill="url(#gAtis2)"/>
+      <g stroke="#c084fc" stroke-opacity="0.32" stroke-width="1.2" fill="none">
+        <path d="M95 66 L185 38 L275 66 L185 94 Z"/><path d="M185 38 L185 94"/><path d="M275 66 L332 48"/><path d="M275 66 L332 86"/>
+      </g>
+      <circle cx="95" cy="66" r="14" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.7"/>
+      <text x="95" y="70" text-anchor="middle" fill="#fbcfe8" font-size="9" font-family="monospace">PDF</text>
+      <circle cx="185" cy="38" r="10" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.8"/>
+      <circle cx="185" cy="94" r="10" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.8"/>
+      <rect x="252" y="50" width="48" height="32" rx="8" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.75"/>
+      <text x="276" y="70" text-anchor="middle" fill="#f3effa" font-size="10" font-family="monospace">RAG</text>
+      <circle cx="332" cy="48" r="9" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.8"/>
+      <circle cx="332" cy="86" r="9" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.8"/>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">embeddings → ChromaDB → Gemini JSON</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_atis_meta">Applied AI · RAG &amp; Assistive Tech · Individual</p>
+                <h3>ATIS (v1 → v2)</h3>
+              </div>
+              <a href="https://github.com/Rafa-sheSoares/ATIS.vs2" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="link_repo">Repository</span> ↗
+              </a>
+            </div>
+            <p class="project-summary" data-i18n-html="p_atis_sum">
+              Multimodal assistant (text, image, and audio) for Assistive Technology and scientific PDF analysis in Python.
+              The move from <strong>v1 to v2</strong> came from a practical goal: achieving broader yet more concise search results across topics.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_atis_tech">
+              <strong>Stack:</strong> Python, FastAPI, Streamlit, ChromaDB, SQLite, sentence-transformers, scikit-learn, Google Gemini, BLEU, Docker Compose
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_atis_prob">Retrieve reliable information from multiple PDFs and overcome the initial challenge of delivering answers that were both comprehensive and concise.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_solution">Solution &amp; evolution</h4>
+                  <p data-i18n="p_atis_sol">v1 combined PDF ingestion, overlapping chunking, multilingual embeddings in ChromaDB, clustering, anomaly detection, and a REST API + Streamlit in Docker Compose. v2 added multimodal assistive features, FastAPI, SQLite memory, Google Gemini structured JSON validation, scope filters, and BLEU evaluation.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_role">My contribution</h4>
+                  <p data-i18n="p_atis_role">Individual project: design, ingestion and retrieval pipeline, containerization with Docker Compose, and evolution of the validation layer.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_learn">Decisions &amp; learnings</h4>
+                  <p data-i18n="p_atis_learn">Separating semantic retrieval (ChromaDB) from LLM validation clarified how scope filters and structured outputs make responses more predictable and useful.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- VisionStream -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gVs" cx="72%" cy="35%" r="70%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.30"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gVs2" cx="20%" cy="80%" r="60%"><stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.22"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gVs)"/><rect width="420" height="132" fill="url(#gVs2)"/>
+      <rect x="64" y="34" width="118" height="72" rx="8" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.45"/>
+      <rect x="86" y="49" width="44" height="40" rx="3" fill="none" stroke="#f472b6" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <rect x="136" y="60" width="32" height="28" rx="3" fill="none" stroke="#c084fc" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <path d="M188 70 L236 70" stroke="#7dd3fc" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="236" y="46" width="118" height="48" rx="10" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.6"/>
+      <path d="M250 72 L264 72 L272 56 L282 82 L292 64 L302 72 L340 72" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">CQRS · Outbox/Inbox · /ws · /metrics</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_vs_meta">Architecture · Events &amp; Real-Time · Backend</p>
+                <h3>VisionStream</h3>
+              </div>
+              <a href="https://github.com/Rafa-sheSoares/vision-stream-backend" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="link_repo">Repository</span> ↗
+              </a>
+            </div>
+            <p class="project-summary" data-i18n="p_vs_sum">
+              Event-driven full-stack platform for asynchronous, secure image processing with real-time WebSocket notifications,
+              Clean Architecture, CQRS, an AI vision worker, and observability.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_vs_tech">
+              <strong>Stack:</strong> TypeScript, Node.js, Python, Streamlit, WebSockets, Docker Compose, Prometheus, Winston, AsyncAPI 2.6
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_vs_prob">Process image uploads asynchronously, safely, and resiliently — preventing spoofed files, silent inference failures, and common WebSocket risks (CSWSH, query-string tokens, IP abuse).</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_how">How it works</h4>
+                  <p data-i18n-html="p_vs_how">Validates real file <em>magic bytes</em> (PNG, JPEG, WebP, GIF), persists events via Outbox/Inbox (CQRS), runs a vision worker (<code>Xenova/yolos-tiny@q8</code>) generating SVG overlays, and pushes live updates to Streamlit over <code>/ws</code>.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_arch">Architecture &amp; decisions</h4>
+                  <p data-i18n-html="p_vs_arch">Clean Architecture documented with C4 diagrams and <code>ADR-001</code>–<code>ADR-009</code>; Edge Cache (<code>X-Cache</code>); JWT (HS256) with <code>TokenDenylist</code> revocation and RBAC; <em>Circuit Breaker</em>, exponential backoff, and DLQ.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_obs">Observability &amp; delivery</h4>
+                  <p data-i18n-html="p_vs_obs">Structured logs with Winston, Prometheus metrics at <code>/metrics</code>, unit tests, GitHub Actions CI, and single-command startup via <code>docker compose up --build</code>.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- ForumHub -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gFh" cx="30%" cy="60%" r="65%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.26"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gFh)"/>
+      <g font-family="monospace" font-size="9.5">
+        <rect x="44" y="38" width="150" height="24" rx="6" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.5"/>
+        <text x="56" y="53" fill="#7dd3fc">POST</text><text x="90" y="53" fill="#f3effa">/login · JWT</text>
+        <rect x="44" y="70" width="190" height="24" rx="6" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.5"/>
+        <text x="56" y="85" fill="#fbcfe8">GET</text><text x="86" y="85" fill="#f3effa">/topics · Flyway</text>
+        <rect x="266" y="44" width="110" height="44" rx="10" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.55"/>
+        <text x="321" y="63" text-anchor="middle" fill="#fbcfe8" font-size="11">Java</text>
+        <text x="321" y="78" text-anchor="middle" fill="#b9b1cf" font-size="8.5">Spring Boot</text>
+      </g>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">REST API · Swagger UI</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_fh_meta">Backend · Java &amp; REST API</p>
+                <h3>ForumHub</h3>
+              </div>
+              <a href="https://github.com/Rafa-sheSoares/ForumHub" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="link_repo">Repository</span> ↗
+              </a>
+            </div>
+            <p class="project-summary" data-i18n="p_fh_sum">
+              RESTful forum API built in Java with JWT authentication, topic lifecycle management, versioned database migrations via Flyway, and interactive Swagger UI documentation.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_fh_tech">
+              <strong>Stack:</strong> Java, Spring Boot, REST API, JWT, Flyway, Swagger UI
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_fh_prob">Model clear business rules for a discussion forum API with controlled access, consistent database evolution, and discoverable endpoints.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_arch">Decisions &amp; learnings</h4>
+                  <p data-i18n="p_fh_arch">Using JWT for stateless authentication, Flyway for reproducible schema migrations, and Swagger UI for contract documentation reinforced disciplined backend development in Java.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- ServidorOn & IFgenia -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gSrv" cx="65%" cy="30%" r="65%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.25"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gSrv)"/>
+      <g stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.4" fill="none">
+        <path d="M108 66 L186 66"/><path d="M234 66 L306 66"/>
+      </g>
+      <rect x="52" y="48" width="56" height="36" rx="8" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.65"/>
+      <text x="80" y="70" text-anchor="middle" fill="#fbcfe8" font-size="9.5" font-family="monospace">n8n</text>
+      <circle cx="210" cy="66" r="24" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.75"/>
+      <text x="210" y="70" text-anchor="middle" fill="#f3effa" font-size="9.5" font-family="monospace">RAG</text>
+      <rect x="306" y="48" width="66" height="36" rx="8" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.65"/>
+      <text x="339" y="70" text-anchor="middle" fill="#7dd3fc" font-size="9" font-family="monospace">API/SQL</text>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">1º lugar XBase 2026 · ERBASE · SBC</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_srv_meta">IFPE Extension · Automation · RAG &amp; Research</p>
+                <h3>ServidorOn &amp; IFgenia</h3>
+              </div>
+              <span class="project-note">OFÍCIO Nº 9/2026/DEAD/IFPE</span>
+            </div>
+            <p class="project-summary" data-i18n-html="p_srv_sum">
+              Extension fellowship in the Autonomia e Renda Program (Petrobras / IFPE), building automations and a support bot — alongside <strong>IFgenia</strong>, a RAG + n8n assistant created to make reading public calls/edicts simpler and more accessible (1st place, XBase 2026 / ERBASE).
+            </p>
+            <p class="tech-inline" data-i18n-html="p_srv_tech">
+              <strong>Stack:</strong> n8n, RAG, WhatsApp/Meta API, SQL, technical documentation, videos &amp; training
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_srv_prob">Reduce manual operational work inside the extension program and lower the barrier to understanding dense public edicts.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_solution">Solution &amp; results</h4>
+                  <p data-i18n-html="p_srv_sol">Automated workflows connecting n8n, WhatsApp/Meta API, and SQL, plus onboarding docs and training. <strong>IFgenia</strong> earned 1st place at XBase 2026 (ERBASE) and an SBC paper.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- Café Museu -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gCafe" cx="35%" cy="35%" r="70%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.20"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gCafe2" cx="80%" cy="75%" r="60%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.22"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gCafe)"/><rect width="420" height="132" fill="url(#gCafe2)"/>
+      <rect x="52" y="40" width="90" height="58" rx="8" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.5"/>
+      <rect x="64" y="52" width="66" height="8" rx="4" fill="#f472b6" fill-opacity="0.4"/>
+      <rect x="64" y="66" width="44" height="6" rx="3" fill="#7dd3fc" fill-opacity="0.35"/>
+      <rect x="64" y="78" width="54" height="6" rx="3" fill="#c084fc" fill-opacity="0.35"/>
+      <rect x="174" y="48" width="84" height="42" rx="8" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.55"/>
+      <text x="216" y="73" text-anchor="middle" fill="#f3effa" font-size="9" font-family="monospace">PostgreSQL</text>
+      <rect x="290" y="48" width="80" height="42" rx="8" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.55"/>
+      <text x="330" y="73" text-anchor="middle" fill="#fbcfe8" font-size="9" font-family="monospace">Pay/Ship</text>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">Headless e-commerce · Backend &amp; QA</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_cafe_meta">Full-Stack E-Commerce · Team · Backend &amp; QA</p>
+                <h3>Café Museu</h3>
+              </div>
+              <span class="project-note" data-i18n="note_private">Private repo / migrating from GitLab</span>
+            </div>
+            <p class="project-summary" data-i18n="p_cafe_sum">
+              Headless e-commerce store built as a team project with a focus on backend, relational persistence in PostgreSQL, payment and shipping integrations, and automated quality checks.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_cafe_tech">
+              <strong>Stack:</strong> Node.js, TypeScript, PostgreSQL, React, payment &amp; shipping integrations, automated testing
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_cafe_prob">Build a decoupled storefront capable of handling catalog, orders, external payment/shipping flows, and reliable backend validation.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_role">Focus &amp; scope</h4>
+                  <p data-i18n="p_cafe_role">Worked on Backend &amp; QA within the team, integrating PostgreSQL, external services, and automated tests to protect core store flows.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- OpenMarket -->
+          <article class="project-card">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gOm" cx="50%" cy="50%" r="70%"><stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.20"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gOm)"/>
+      <g fill="#1e1930" stroke="#c084fc" stroke-opacity="0.55">
+        <rect x="44" y="42" width="66" height="26" rx="6"/><rect x="130" y="42" width="66" height="26" rx="6"/>
+        <rect x="216" y="42" width="66" height="26" rx="6"/><rect x="302" y="42" width="74" height="26" rx="6"/>
+      </g>
+      <line x1="44" y1="88" x2="376" y2="88" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 4"/>
+      <g stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2">
+        <line x1="77" y1="68" x2="77" y2="88"/><line x1="163" y1="68" x2="163" y2="88"/>
+        <line x1="249" y1="68" x2="249" y2="88"/><line x1="339" y1="68" x2="339" y2="88"/>
+      </g>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">EDA · C4 Model · 11 ADRs · Circuit Breaker</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_om_meta">Software Architecture · Team · Documentation</p>
+                <h3>OpenMarket</h3>
+              </div>
+              <span class="project-note" data-i18n="note_docs">Architecture documentation only</span>
+            </div>
+            <p class="project-summary" data-i18n="p_om_sum">
+              Team capstone modeling an event-driven architecture for a multi-platform marketplace — focused on structural trade-offs, service contracts, and coupling analysis, with no functional code.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_om_tech">
+              <strong>Approach:</strong> EDA, 6 services, API Gateway/BFF, C4 Model (levels 1–3), UML, PlantUML, 11 accepted ADRs, Circuit Breaker
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_om_prob">Design a marketplace across distinct domains (catalog, inventory, checkout, shipping, notifications, reporting) without creating tight coupling.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_arch">Architecture &amp; honest scope</h4>
+                  <p data-i18n="p_om_arch">Documentation-only project (no production implementation): 6 event-driven services, JWT auth, Circuit Breaker on the payment gateway, C4 diagrams, UML, and 11 accepted ADRs.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+
+          <!-- Ministry of Code SQ3 -->
+          <article class="project-card wide">
+            <div class="project-cover" aria-hidden="true"><svg viewBox="0 0 420 132" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="gSq" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.24"/><stop offset="100%" stop-color="#120f1f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="420" height="132" fill="#120f1f"/><rect width="420" height="132" fill="url(#gSq)"/>
+      <g font-family="monospace" font-size="9" text-anchor="middle">
+        <rect x="44" y="48" width="90" height="36" rx="18" fill="#1e1930" stroke="#7dd3fc" stroke-opacity="0.65"/>
+        <text x="89" y="69" fill="#7dd3fc">API Tests</text>
+        <line x1="134" y1="66" x2="166" y2="66" stroke="#c084fc" stroke-opacity="0.6" stroke-width="1.5"/>
+        <rect x="166" y="48" width="96" height="36" rx="18" fill="#1e1930" stroke="#c084fc" stroke-opacity="0.7"/>
+        <text x="214" y="69" fill="#f3effa">JSON Schema</text>
+        <line x1="262" y1="66" x2="294" y2="66" stroke="#f472b6" stroke-opacity="0.6" stroke-width="1.5"/>
+        <rect x="294" y="48" width="84" height="36" rx="18" fill="#1e1930" stroke="#f472b6" stroke-opacity="0.7"/>
+        <text x="336" y="69" fill="#fbcfe8">CI/CD</text>
+      </g>
+      <text x="20" y="24" fill="#b9b1cf" font-size="9" font-family="monospace" opacity="0.8">GitLab CI · GitHub Actions</text>
+    </svg></div>
+            <div class="project-body">
+              <div class="project-top">
+              <div>
+                <p class="project-meta" data-i18n="p_sq3_meta">Software Quality · Team · CI/CD</p>
+                <h3>Ministry of Code SQ3</h3>
+              </div>
+              <a href="https://github.com/Rafa-sheSoares" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub ↗
+              </a>
+            </div>
+            <p class="project-summary" data-i18n="p_sq3_sum">
+              Team project centered on API testing and continuous integration, validating public GitHub endpoints with JSON Schema contracts and automated reports inside CI/CD pipelines.
+            </p>
+            <p class="tech-inline" data-i18n-html="p_sq3_tech">
+              <strong>Stack:</strong> CI/CD, GitLab CI, GitHub Actions, API testing, JSON Schema contract validation, TypeScript
+            </p>
+            <details class="case-details">
+              <summary data-i18n="details_toggle">View engineering details</summary>
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="lbl_problem">Problem</h4>
+                  <p data-i18n="p_sq3_prob">Ensure external API responses stick to expected contracts and surface regressions quickly on every change.</p>
+                </div>
+                <div class="case-block">
+                  <h4 data-i18n="lbl_solution">Solution &amp; decisions</h4>
+                  <p data-i18n="p_sq3_sol">Automated API tests with JSON Schema validation, reporting, and GitLab CI / GitHub Actions pipelines — a CI/CD habit I bring across my development projects.</p>
+                </div>
+              </div>
+            </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I think about tech & stack -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="skills_cmd">04 · how i think about tech</p>
+          <h2 data-i18n="skills_title">Areas of focus &amp; tools</h2>
+          <p class="section-desc" data-i18n="skills_desc">
+            No wall of badges: what I already use in projects, separated from what I am actively deepening.
+          </p>
+        </div>
+
+        <div class="thinking-grid">
+          <div class="clean-panel">
+            <h3 data-i18n="areas_title">Where I'm steering my career</h3>
+            <ul class="interest-list">
+              <li data-i18n-html="area_1"><strong>Software Architecture:</strong> separating responsibilities, documenting trade-offs (ADRs), and keeping systems simple to evolve.</li>
+              <li data-i18n-html="area_2"><strong>Backend &amp; APIs:</strong> clear business rules, well-defined contracts, security, and service integrations.</li>
+              <li data-i18n-html="area_3"><strong>Applied AI &amp; RAG:</strong> retrieving context thoughtfully, structuring outputs, and evaluating quality honestly.</li>
+              <li data-i18n-html="area_4"><strong>Automation:</strong> removing repetitive manual work and building practical workflows for real teams.</li>
+            </ul>
+          </div>
+
+          <div class="clean-panel">
+            <h3 data-i18n="stack_title">Technologies &amp; tools</h3>
+            <div class="stack-group">
+              <p class="stack-label" data-i18n="sg_1_lbl">Backend, business rules &amp; data</p>
+              <p class="stack-items">Java, Spring Boot, Python, FastAPI, PostgreSQL, SQL, SQLite, Node.js</p>
+            </div>
+            <div class="stack-group">
+              <p class="stack-label" data-i18n="sg_2_lbl">Applied AI, automation &amp; integration</p>
+              <p class="stack-items">ChromaDB, Google Gemini, scikit-learn, n8n, WhatsApp/Meta API, REST APIs, WebSockets</p>
+            </div>
+            <div class="stack-group">
+              <p class="stack-label" data-i18n="sg_3_lbl">Quality, architecture &amp; delivery</p>
+              <p class="stack-items">Docker Compose, GitLab CI, GitHub Actions, Flyway, Swagger UI, API testing, C4 Model, ADRs, AsyncAPI, Prometheus</p>
+            </div>
+            <div class="stack-group">
+              <p class="stack-label" data-i18n="sg_4_lbl">Foundations / currently deepening</p>
+              <p class="stack-items" data-i18n-html="sg_4_val">TypeScript, information security (<em>Hackers do Bem</em>), LLM evaluation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #EmTech Journal -->
+    <section id="emtech">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="em_cmd">05 · #emtech journal</p>
+          <h2 data-i18n="em_title">Artifacts &amp; discoveries</h2>
+          <p class="section-desc" data-i18n-html="em_desc">
+            A dedicated space for reflections and artifacts from the <em>Exploring Emerging Technologies for Lifelong Learning and Success</em> track
+            (SUNY #EmTech / Coursera — Instituto Bold scholarship).
+          </p>
+        </div>
+
+        <div class="filter-row" role="tablist" aria-label="Filter artifacts">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">All</button>
+          <button type="button" class="filter-btn" data-filter="m1" data-i18n="flt_m1">Module 1</button>
+          <button type="button" class="filter-btn" data-filter="next" data-i18n="flt_next">Next modules</button>
+        </div>
+
+        <div class="artifact-list" id="artifactList">
+          <article class="artifact-card" data-category="m1">
+            <div class="artifact-top">
+              <span class="artifact-badge" data-i18n="a1_badge">Module 1 · Lifelong learning</span>
+              <span class="artifact-status" data-i18n="st_wip">In progress</span>
+            </div>
+            <h3 data-i18n="a1_title">Building the ePortfolio &amp; initial reflection</h3>
+            <p data-i18n="a1_desc">
+              Choosing GitHub Pages as a free, personal space to gather my journey, real projects,
+              and reflections on continuous learning without losing simplicity.
+            </p>
+          </article>
+
+          <article class="artifact-card" data-category="m1">
+            <div class="artifact-top">
+              <span class="artifact-badge" data-i18n="a2_badge">Module 1 · Discovery exercise</span>
+              <span class="artifact-status soon" data-i18n="st_add">To be added</span>
+            </div>
+            <h3 data-i18n="a2_title">Digital footprint, Creative Commons &amp; accessibility</h3>
+            <p data-i18n="a2_desc">
+              Reserved space to paste the artifact and final reflection on caring for digital identity,
+              using properly licensed resources, and keeping pages readable and accessible.
+            </p>
+          </article>
+
+          <article class="artifact-card" data-category="next">
+            <div class="artifact-top">
+              <span class="artifact-badge" data-i18n="a3_badge">Upcoming modules · SUNY #EmTech</span>
+              <span class="artifact-status soon" data-i18n="st_plan">Planned</span>
+            </div>
+            <h3 data-i18n="a3_title">New tools &amp; course projects</h3>
+            <p data-i18n="a3_desc">
+              As I move through the track, I'll document what I tested, what worked well,
+              and how it connects to Software Engineering and applied AI.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-cmd" data-i18n="cnt_cmd">06 · contact</p>
+          <h2 data-i18n="cnt_title">Let's talk?</h2>
+        </div>
+
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <h3 data-i18n="cnt_sub">Open to connections, learning, and opportunities</h3>
+            <p data-i18n="cnt_desc">
+              If you'd like to chat about projects, backend development, architecture, applied AI, or Software Engineering opportunities,
+              feel free to reach out through any of the channels here.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a href="https://github.com/Rafa-sheSoares" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+              GitHub <span>@Rafa-sheSoares ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rafaela-soares-dev/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+              LinkedIn <span>rafaela-soares-dev ↗</span>
+            </a>
+            <a href="mailto:rafashesoares@gmail.com" class="contact-link-item">
+              <span data-i18n="cnt_email1" style="color:inherit;font-family:inherit;font-size:0.9rem;">Email</span> <span>rafashesoares@gmail.com</span>
+            </a>
+            <a href="mailto:rafa.soares.dev@gmail.com" class="contact-link-item">
+              <span data-i18n="cnt_email2" style="color:inherit;font-family:inherit;font-size:0.9rem;">Dev email</span> <span>rafa.soares.dev@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p data-i18n-html="footer_text">Made with ☕, curiosity, and care by Rafaela Soares <span class="flower">✿</span></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
