@@ -20,7 +20,6 @@
           <a href="#journey" data-i18n="nav_journey">Journey</a>
           <a href="#projects" data-i18n="nav_projects">Projects</a>
           <a href="#skills" data-i18n="nav_skills">Stack</a>
-          <a href="#emtech">#EmTech</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
         <div class="lang-switch" role="group" aria-label="Language selector">
@@ -209,22 +208,21 @@
               </a>
             </div>
             <p class="project-summary" data-i18n-html="p_atis_sum">
-              Domain-restricted RAG assistant for Assistive Technology built on scientific PDFs, multilingual semantic search in ChromaDB, and structured JSON validation with Google Gemini.
-              Evolving from <strong>v1 to v2</strong> separated retrieval from LLM triage and added FastAPI, SQLite conversation memory, BLEU evaluation, and multimodal interaction (text, image, and audio).
+              Assistive Technology RAG assistant in Python that evolved across two versions: <strong>v1 (Data Science)</strong> retrieved original scientific PDF excerpts with ChromaDB and scikit-learn, while <strong>v2 (Deep Learning, ATIS.vs2)</strong> implemented a live FastAPI + Streamlit service with verified text, image, and audio support.
             </p>
             <p class="tech-inline" data-i18n-html="p_atis_tech">
-              <strong>Stack (v2):</strong> Python, FastAPI, Streamlit, ChromaDB, SQLite, sentence-transformers, Google Gemini, BLEU
+              <strong>Stack (v2):</strong> Python, FastAPI, Streamlit, ChromaDB, SQLite, sentence-transformers, Google Gemini, gTTS, BLEU
             </p>
             <details class="case-details">
               <summary data-i18n="details_toggle">View engineering details</summary>
               <div class="case-grid">
                 <div class="case-block">
                   <h4 data-i18n="lbl_problem">Problem</h4>
-                  <p data-i18n="p_atis_prob">Retrieve reliable answers strictly grounded in scientific PDFs while blocking out-of-domain prompts and achieving results that are both broad and concise.</p>
+                  <p data-i18n="p_atis_prob">Move from raw excerpt search over 50+ scientific PDFs (v1) to a domain-restricted generative assistant (v2) that answers concisely without hallucinating outside its scope.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_solution">Solution &amp; evolution</h4>
-                  <p data-i18n="p_atis_sol">v1 focused on data science over the PDF corpus (chunking with overlap, multilingual embeddings in ChromaDB, and exploratory clustering/anomaly checks with scikit-learn). v2 rebuilt the service around FastAPI + Streamlit with a strict cosine-distance cutoff (&le; 0.50), Gemini JSON domain triage, SQLite session history, multimodal inputs/outputs, and BLEU scoring.</p>
+                  <p data-i18n="p_atis_sol">v1 (Data Science, Docker Compose) handled PDF ingestion, overlapping chunks, multilingual embeddings in ChromaDB, and scikit-learn clustering/anomaly detection without LLM generation. v2 (Deep Learning) kept the ChromaDB index with a cosine-distance cutoff (&le; 0.50) and added FastAPI, Gemini JSON domain triage, SQLite session memory, BLEU scoring, and working multimodal flows (text queries, PNG/JPG upload via Gemini Vision, microphone/WAV/MP3 transcription, gTTS MP3 audio output, and explanatory visuals).</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_role">My contribution</h4>
@@ -425,24 +423,24 @@
                 <p class="project-meta" data-i18n="p_cafe_meta">Full-Stack E-Commerce · Team · Backend &amp; QA</p>
                 <h3>Café Museu</h3>
               </div>
-              <span class="project-note" data-i18n="note_private">Private repo / migrating from GitLab</span>
+              <span class="project-note" data-i18n="note_private">Private team repository</span>
             </div>
             <p class="project-summary" data-i18n="p_cafe_sum">
-              Headless e-commerce store built as a team project with a focus on backend, relational persistence in PostgreSQL, payment and shipping integrations, and automated quality checks.
+              Headless e-commerce monorepo kept in a private team repository. Public technical overview: Medusa v2 backend in TypeScript/Node.js with PostgreSQL, mobile-first React + Vite storefront, payment/shipping integrations, and 450+ automated tests.
             </p>
             <p class="tech-inline" data-i18n-html="p_cafe_tech">
-              <strong>Stack:</strong> Node.js, TypeScript, PostgreSQL, React, payment &amp; shipping integrations, automated testing
+              <strong>Stack:</strong> Medusa v2, TypeScript, Node.js, PostgreSQL, React, Vite, Tailwind CSS, Docker Compose, automated testing
             </p>
             <details class="case-details">
               <summary data-i18n="details_toggle">View engineering details</summary>
               <div class="case-grid">
                 <div class="case-block">
                   <h4 data-i18n="lbl_problem">Problem</h4>
-                  <p data-i18n="p_cafe_prob">Build a decoupled storefront capable of handling catalog, orders, external payment/shipping flows, and reliable backend validation.</p>
+                  <p data-i18n="p_cafe_prob">Architect a decoupled commercial storefront (kept private by team/client governance) handling catalog, orders, transactional order emails, external payment/shipping webhooks, and strict backend validation.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_role">Focus &amp; scope</h4>
-                  <p data-i18n="p_cafe_role">Worked on Backend &amp; QA within the team, integrating PostgreSQL, external services, and automated tests to protect core store flows.</p>
+                  <p data-i18n="p_cafe_role">Contributed to Backend &amp; QA across the Medusa/PostgreSQL API, payment (HMAC) and shipping integrations, operational notification flows, and automated test suites protecting checkout and order rules.</p>
                 </div>
               </div>
             </details>
@@ -519,29 +517,29 @@
             <div class="project-body">
               <div class="project-top">
               <div>
-                <p class="project-meta" data-i18n="p_sq3_meta">Software Quality · Team · CI/CD</p>
-                <h3>Ministry of Code SQ3</h3>
+                <p class="project-meta" data-i18n="p_sq3_meta">Software Quality · API &amp; Contract Testing · CI/CD</p>
+                <h3>GitHub API Contract &amp; QA Suite</h3>
               </div>
-              <a href="https://github.com/Rafa-sheSoares" target="_blank" rel="noopener noreferrer" class="project-link">
-                GitHub ↗
+              <a href="https://github.com/Rafa-sheSoares/github-api-contract-tests" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="link_repo">Repository</span> ↗
               </a>
             </div>
             <p class="project-summary" data-i18n="p_sq3_sum">
-              Team project centered on API testing and continuous integration, validating public GitHub endpoints with JSON Schema contracts and automated reports inside CI/CD pipelines.
+              Automated API and JSON Schema contract test suite built with Playwright and TypeScript, validating public GitHub REST endpoints across smoke, regression, unit, and E2E suites with Allure reporting.
             </p>
             <p class="tech-inline" data-i18n-html="p_sq3_tech">
-              <strong>Stack:</strong> CI/CD, GitLab CI, GitHub Actions, API testing, JSON Schema contract validation, TypeScript
+              <strong>Stack:</strong> Playwright Test, TypeScript, Axios, AJV (JSON Schema), Allure Report, GitLab CI, GitHub Actions
             </p>
             <details class="case-details">
               <summary data-i18n="details_toggle">View engineering details</summary>
               <div class="case-grid">
                 <div class="case-block">
                   <h4 data-i18n="lbl_problem">Problem</h4>
-                  <p data-i18n="p_sq3_prob">Ensure external API responses stick to expected contracts and surface regressions quickly on every change.</p>
+                  <p data-i18n="p_sq3_prob">Ensure external REST API responses strictly match expected JSON Schema contracts, handle 404 edge cases predictably, and produce auditable execution artifacts on every run.</p>
                 </div>
                 <div class="case-block">
-                  <h4 data-i18n="lbl_solution">Solution &amp; decisions</h4>
-                  <p data-i18n="p_sq3_sol">Automated API tests with JSON Schema validation, reporting, and GitLab CI / GitHub Actions pipelines — a CI/CD habit I bring across my development projects.</p>
+                  <h4 data-i18n="lbl_solution">How to run &amp; decisions</h4>
+                  <p data-i18n-html="p_sq3_sol">Layered Singleton HTTP client (Axios) + AJV schema validator across 4 Playwright projects (<code>smoke</code>, <code>regression</code>, <code>unit</code>, <code>e2e</code>). Reproducible in 3 steps: <code>npm ci</code> &rarr; <code>npm run test:logs</code> &rarr; <code>npm run allure:generate</code> (or <code>npm run report</code>).</p>
                 </div>
               </div>
             </details>
@@ -596,69 +594,11 @@
       </div>
     </section>
 
-    <!-- #EmTech Journal -->
-    <section id="emtech">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-cmd" data-i18n="em_cmd">05 · #emtech journal</p>
-          <h2 data-i18n="em_title">Artifacts &amp; discoveries</h2>
-          <p class="section-desc" data-i18n-html="em_desc">
-            A dedicated space for reflections and artifacts from the <em>Exploring Emerging Technologies for Lifelong Learning and Success</em> track
-            (SUNY #EmTech / Coursera — Instituto Bold scholarship).
-          </p>
-        </div>
-
-        <div class="filter-row" role="tablist" aria-label="Filter artifacts">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">All</button>
-          <button type="button" class="filter-btn" data-filter="m1" data-i18n="flt_m1">Module 1</button>
-          <button type="button" class="filter-btn" data-filter="next" data-i18n="flt_next">Next modules</button>
-        </div>
-
-        <div class="artifact-list" id="artifactList">
-          <article class="artifact-card" data-category="m1">
-            <div class="artifact-top">
-              <span class="artifact-badge" data-i18n="a1_badge">Module 1 · Lifelong learning</span>
-              <span class="artifact-status" data-i18n="st_wip">In progress</span>
-            </div>
-            <h3 data-i18n="a1_title">Building the ePortfolio &amp; initial reflection</h3>
-            <p data-i18n="a1_desc">
-              Choosing GitHub Pages as a free, personal space to gather my journey, real projects,
-              and reflections on continuous learning without losing simplicity.
-            </p>
-          </article>
-
-          <article class="artifact-card" data-category="m1">
-            <div class="artifact-top">
-              <span class="artifact-badge" data-i18n="a2_badge">Module 1 · Discovery exercise</span>
-              <span class="artifact-status soon" data-i18n="st_add">To be added</span>
-            </div>
-            <h3 data-i18n="a2_title">Digital footprint, Creative Commons &amp; accessibility</h3>
-            <p data-i18n="a2_desc">
-              Reserved space to paste the artifact and final reflection on caring for digital identity,
-              using properly licensed resources, and keeping pages readable and accessible.
-            </p>
-          </article>
-
-          <article class="artifact-card" data-category="next">
-            <div class="artifact-top">
-              <span class="artifact-badge" data-i18n="a3_badge">Upcoming modules · SUNY #EmTech</span>
-              <span class="artifact-status soon" data-i18n="st_plan">Planned</span>
-            </div>
-            <h3 data-i18n="a3_title">New tools &amp; course projects</h3>
-            <p data-i18n="a3_desc">
-              As I move through the track, I'll document what I tested, what worked well,
-              and how it connects to Software Engineering and applied AI.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact -->
     <section id="contact">
       <div class="container">
         <div class="section-head">
-          <p class="section-cmd" data-i18n="cnt_cmd">06 · contact</p>
+          <p class="section-cmd" data-i18n="cnt_cmd">05 · contact</p>
           <h2 data-i18n="cnt_title">Let's talk?</h2>
         </div>
 
