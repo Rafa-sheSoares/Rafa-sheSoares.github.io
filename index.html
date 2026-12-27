@@ -141,8 +141,8 @@
             <p class="timeline-meta" data-i18n="tl3_meta">Extension, research &amp; conference · 09/2025 – 07/2026</p>
             <h3 data-i18n="tl3_title">ServidorOn &amp; IFgenia (Petrobras / IFPE)</h3>
             <p data-i18n-html="tl3_desc">
-              Extension fellow building automations and a support bot with n8n, WhatsApp/Meta API, and SQL, plus documentation, videos, and training.
-              <strong>IFgenia</strong> won 1st place at the XBase 2026 Prototype Showcase (ERBASE) and resulted in an SBC paper.
+              Completed an extension fellowship where I developed workflow automations and a support bot with n8n, WhatsApp/Meta API, and SQL, alongside technical documentation, videos, and training.
+              <strong>IFgenia</strong> won <a href="assets/certificado-xbase-2026-ifgenia.pdf" target="_blank" rel="noopener noreferrer" class="project-link">1st place at the XBase 2026 Prototype Showcase (ERBASE) ↗</a> and was published as an <a href="https://sol.sbc.org.br/index.php/erbase/article/view/46298" target="_blank" rel="noopener noreferrer" class="project-link">SBC paper (SOL) ↗</a>.
             </p>
           </div>
 
@@ -209,26 +209,26 @@
               </a>
             </div>
             <p class="project-summary" data-i18n-html="p_atis_sum">
-              Multimodal assistant (text, image, and audio) for Assistive Technology and scientific PDF analysis in Python.
-              The move from <strong>v1 to v2</strong> came from a practical goal: achieving broader yet more concise search results across topics.
+              Domain-restricted RAG assistant for Assistive Technology built on scientific PDFs, multilingual semantic search in ChromaDB, and structured JSON validation with Google Gemini.
+              Evolving from <strong>v1 to v2</strong> separated retrieval from LLM triage and added FastAPI, SQLite conversation memory, BLEU evaluation, and multimodal interaction (text, image, and audio).
             </p>
             <p class="tech-inline" data-i18n-html="p_atis_tech">
-              <strong>Stack:</strong> Python, FastAPI, Streamlit, ChromaDB, SQLite, sentence-transformers, scikit-learn, Google Gemini, BLEU, Docker Compose
+              <strong>Stack (v2):</strong> Python, FastAPI, Streamlit, ChromaDB, SQLite, sentence-transformers, Google Gemini, BLEU
             </p>
             <details class="case-details">
               <summary data-i18n="details_toggle">View engineering details</summary>
               <div class="case-grid">
                 <div class="case-block">
                   <h4 data-i18n="lbl_problem">Problem</h4>
-                  <p data-i18n="p_atis_prob">Retrieve reliable information from multiple PDFs and overcome the initial challenge of delivering answers that were both comprehensive and concise.</p>
+                  <p data-i18n="p_atis_prob">Retrieve reliable answers strictly grounded in scientific PDFs while blocking out-of-domain prompts and achieving results that are both broad and concise.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_solution">Solution &amp; evolution</h4>
-                  <p data-i18n="p_atis_sol">v1 combined PDF ingestion, overlapping chunking, multilingual embeddings in ChromaDB, clustering, anomaly detection, and a REST API + Streamlit in Docker Compose. v2 added multimodal assistive features, FastAPI, SQLite memory, Google Gemini structured JSON validation, scope filters, and BLEU evaluation.</p>
+                  <p data-i18n="p_atis_sol">v1 focused on data science over the PDF corpus (chunking with overlap, multilingual embeddings in ChromaDB, and exploratory clustering/anomaly checks with scikit-learn). v2 rebuilt the service around FastAPI + Streamlit with a strict cosine-distance cutoff (&le; 0.50), Gemini JSON domain triage, SQLite session history, multimodal inputs/outputs, and BLEU scoring.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_role">My contribution</h4>
-                  <p data-i18n="p_atis_role">Individual project: design, ingestion and retrieval pipeline, containerization with Docker Compose, and evolution of the validation layer.</p>
+                  <p data-i18n="p_atis_role">Individual project: corpus ingestion and chunking pipeline, ChromaDB threshold calibration, FastAPI + SQLite architecture, and two-stage domain guardrails.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_learn">Decisions &amp; learnings</h4>
@@ -367,13 +367,20 @@
             <div class="project-body">
               <div class="project-top">
               <div>
-                <p class="project-meta" data-i18n="p_srv_meta">IFPE Extension · Automation · RAG &amp; Research</p>
+                <p class="project-meta" data-i18n="p_srv_meta">IFPE Extension (09/2025 – 07/2026) · Automation &amp; RAG</p>
                 <h3>ServidorOn &amp; IFgenia</h3>
               </div>
-              <span class="project-note">OFÍCIO Nº 9/2026/DEAD/IFPE</span>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <a href="https://sol.sbc.org.br/index.php/erbase/article/view/46298" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span data-i18n="link_sbc">SBC Paper</span> ↗
+                </a>
+                <a href="assets/certificado-xbase-2026-ifgenia.pdf" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span data-i18n="link_cert">1st Place Certificate</span> ↗
+                </a>
+              </div>
             </div>
             <p class="project-summary" data-i18n-html="p_srv_sum">
-              Extension fellowship in the Autonomia e Renda Program (Petrobras / IFPE), building automations and a support bot — alongside <strong>IFgenia</strong>, a RAG + n8n assistant created to make reading public calls/edicts simpler and more accessible (1st place, XBase 2026 / ERBASE).
+              Completed extension fellowship in the Autonomia e Renda Program (Petrobras / IFPE), where I delivered workflow automations and a support bot — alongside <strong>IFgenia</strong>, a RAG + n8n assistant created to make public edicts easier to understand (1st place, XBase 2026 / ERBASE).
             </p>
             <p class="tech-inline" data-i18n-html="p_srv_tech">
               <strong>Stack:</strong> n8n, RAG, WhatsApp/Meta API, SQL, technical documentation, videos &amp; training
@@ -387,7 +394,7 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lbl_solution">Solution &amp; results</h4>
-                  <p data-i18n-html="p_srv_sol">Automated workflows connecting n8n, WhatsApp/Meta API, and SQL, plus onboarding docs and training. <strong>IFgenia</strong> earned 1st place at XBase 2026 (ERBASE) and an SBC paper.</p>
+                  <p data-i18n-html="p_srv_sol">Delivered automated workflows integrating n8n, WhatsApp/Meta API, and SQL, plus onboarding docs, videos, and team training. <strong>IFgenia</strong> earned <a href="assets/certificado-xbase-2026-ifgenia.pdf" target="_blank" rel="noopener noreferrer" class="project-link">1st place at XBase 2026 (ERBASE) ↗</a> and was <a href="https://sol.sbc.org.br/index.php/erbase/article/view/46298" target="_blank" rel="noopener noreferrer" class="project-link">published in SBC OpenLib ↗</a>.</p>
                 </div>
               </div>
             </details>
@@ -570,7 +577,7 @@
             <h3 data-i18n="stack_title">Technologies &amp; tools</h3>
             <div class="stack-group">
               <p class="stack-label" data-i18n="sg_1_lbl">Backend, business rules &amp; data</p>
-              <p class="stack-items">Java, Spring Boot, Python, FastAPI, PostgreSQL, SQL, SQLite, Node.js</p>
+              <p class="stack-items">Java, Spring Boot, Python, FastAPI, TypeScript, Node.js, PostgreSQL, SQL, SQLite</p>
             </div>
             <div class="stack-group">
               <p class="stack-label" data-i18n="sg_2_lbl">Applied AI, automation &amp; integration</p>
@@ -582,7 +589,7 @@
             </div>
             <div class="stack-group">
               <p class="stack-label" data-i18n="sg_4_lbl">Foundations / currently deepening</p>
-              <p class="stack-items" data-i18n-html="sg_4_val">TypeScript, information security (<em>Hackers do Bem</em>), LLM evaluation</p>
+              <p class="stack-items" data-i18n-html="sg_4_val">Information security (<em>Hackers do Bem</em>), LLM evaluation &amp; safety guardrails</p>
             </div>
           </div>
         </div>
@@ -670,11 +677,8 @@
             <a href="https://www.linkedin.com/in/rafaela-soares-dev/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
               LinkedIn <span>rafaela-soares-dev ↗</span>
             </a>
-            <a href="mailto:rafashesoares@gmail.com" class="contact-link-item">
-              <span data-i18n="cnt_email1" style="color:inherit;font-family:inherit;font-size:0.9rem;">Email</span> <span>rafashesoares@gmail.com</span>
-            </a>
-            <a href="mailto:rafa.soares.dev@gmail.com" class="contact-link-item">
-              <span data-i18n="cnt_email2" style="color:inherit;font-family:inherit;font-size:0.9rem;">Dev email</span> <span>rafa.soares.dev@gmail.com</span>
+            <a href="mailto:rafaela.soares.dev@gmail.com" class="contact-link-item">
+              <span data-i18n="cnt_email1" style="color:inherit;font-family:inherit;font-size:0.9rem;">Email</span> <span>rafaela.soares.dev@gmail.com</span>
             </a>
           </div>
         </div>
